@@ -36,4 +36,5 @@ def first(filename):
         print(nb_safe)
 
 if __name__ == "__main__":
+    first(sys.argv[1])
     second(sys.argv[1])

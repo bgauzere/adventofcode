@@ -79,4 +79,5 @@ def first(filename):
 
     
 if __name__ == "__main__":
-    second(sys.argv[1])
+    first(sys.argv[1])
+#    second(sys.argv[1])

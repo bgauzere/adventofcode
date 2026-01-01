@@ -127,4 +127,5 @@ def first(filename):
         get_out(start, block,nb_lines,nb_cols)    
 
 if __name__ == "__main__":
+    first(sys.argv[1])
     second(sys.argv[1])

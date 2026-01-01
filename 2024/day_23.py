@@ -24,7 +24,7 @@ if __name__ == "__main__":
                         clique = [n, neighbors[i], neighbors[j]]
                         clique.sort()
                         cliques.add(tuple(clique))
-    print(cliques)
+    #print(cliques)
     print(len(cliques))
 
     cliques = list(nx.clique.find_cliques(network))

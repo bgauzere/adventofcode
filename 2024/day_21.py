@@ -257,13 +257,13 @@ def cost_code(keypad, keys, level):
     return sum(cost_pair(keypad, a, b, level) for a, b in pairwise("A" + keys))
 
 
-def part2():
+def solve(part1=False):
     codes = get_codes(sys.argv[1])
     result = 0
-
+    nb_rounds = 2 if part1 else 25  # mettre 1 pour la part 1
     for code in codes:
         l_solution = cost_code(
-            num_keypad, code, 25 + 1
+            num_keypad, code, nb_rounds + 1
         )  # mettre 2 à la place de 25 pour la part 1
         int_code = int("".join([i for i in code if i.isdigit()]))
         print(f"{code} : {l_solution},{int_code}, {l_solution*int_code}")
@@ -273,5 +273,5 @@ def part2():
 
 
 if __name__ == "__main__":
-
-    part2()
+    solve(part1=True)
+    solve(part1=False)  

@@ -127,6 +127,7 @@ def display(disk):
     return(to_print)
 
 if __name__ == "__main__":
-    disk = second_gpt(sys.argv[1])
-    print(display(disk))
+    print(checksum(first(sys.argv[1])))
+    disk = second(sys.argv[1])
+#    print(display(disk))
     print(checksum(disk))

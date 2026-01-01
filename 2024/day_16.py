@@ -238,11 +238,11 @@ def main():
     cur_node = start
     cur_dir = 0
     result, directions, pred = shortest_path(lab, start, end)
+    print("Results :")
     for dir in range(4):
         print(result[end, dir])
-        # print(result)
         # dijsktra in python  on lab without networkx
-    display(lab, directions, pred, end, start, height, width)
+    #display(lab, directions, pred, end, start, height, width)
 
 
 def main_part2():
@@ -262,4 +262,5 @@ def main_part2():
 
 
 if __name__ == "__main__":
+    main()
     main_part2()

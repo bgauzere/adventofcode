@@ -72,7 +72,7 @@ def part2(numbers):
 if __name__ == "__main__":
     numbers = read_numbers(sys.argv[1])
     # part 1
-    # generated_numbers = [generate(number) for number in tqdm(numbers)]
-    # print(sum(generated_numbers))
+    generated_numbers = [generate(number) for number in tqdm(numbers)]
+    print(sum(generated_numbers))
     # # part 2
     part2(numbers)

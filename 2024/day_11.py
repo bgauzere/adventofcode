@@ -30,4 +30,6 @@ def first(filename, nb_blinks=25):
 
 
 if __name__ == "__main__":
+    first(sys.argv[1], 25)
     first(sys.argv[1], 75)
+    

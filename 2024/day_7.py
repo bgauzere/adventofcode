@@ -16,6 +16,7 @@ def test_sequence(numbers, permutation, result):
             return False
     return cur == result
 
+
 def test_sequenceV2(numbers, permutation, result):
     cur = numbers[0]
     for n,op in zip(numbers[1:],permutation):
@@ -72,4 +73,5 @@ def first(filename):
             
         print(f"Result sum : {result_sum}")
 if __name__ == "__main__":
+    first(sys.argv[1])
     second(sys.argv[1])
