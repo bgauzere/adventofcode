@@ -91,7 +91,7 @@ def second(content):
         
     rock = np.random.randint(10, size=(6,)) # 24, 13, 10, -3, 1, 2)
     
-    for i in range(1000):
+    for i in range(100  0):
         print(i)
         # optimization
         # t unknown

@@ -11,6 +11,7 @@ ipykernel = "*"
 tqdm = "*"
 ipdb = "*"
 scipy = "*"
+requests = "*"
 
 [dev-packages]
 
